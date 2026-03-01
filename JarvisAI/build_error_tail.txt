@@ -1,0 +1,300 @@
+﻿rkerExecutor.java:54)
+	at org.gradle.executi
+on.BuildOperationFirin
+gBuildWorkerExecutor$E
+xecuteTasks.call(Build
+OperationFiringBuildWo
+rkerExecutor.java:43)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:204)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:199)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:66)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:157)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.cal
+l(DefaultBuildOperatio
+nRunner.java:53)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationExecutor.c
+all(DefaultBuildOperat
+ionExecutor.java:73)
+	at org.gradle.executi
+on.BuildOperationFirin
+gBuildWorkerExecutor.e
+xecute(BuildOperationF
+iringBuildWorkerExecut
+or.java:40)
+28 actionable tasks: 2 executed, 26 up-to-date
+Watched directory hierarchies: [C:\Users\Admin\OneDrive\JARVIS_AI_ASSISTANT\JarvisAI]
+	at org.gradle.interna
+l.build.DefaultBuildLi
+fecycleController.lamb
+da$executeTasks$10(Def
+aultBuildLifecycleCont
+roller.java:264)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.doTransiti
+on(StateTransitionCont
+roller.java:266)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.lambda$try
+Transition$8(StateTran
+sitionController.java:
+177)
+	at org.gradle.interna
+l.work.DefaultSynchron
+izer.withLock(DefaultS
+ynchronizer.java:44)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.tryTransit
+ion(StateTransitionCon
+troller.java:177)
+	at org.gradle.interna
+l.build.DefaultBuildLi
+fecycleController.exec
+uteTasks(DefaultBuildL
+ifecycleController.jav
+a:255)
+	at org.gradle.interna
+l.build.DefaultBuildWo
+rkGraphController$Defa
+ultBuildWorkGraph.runW
+ork(DefaultBuildWorkGr
+aphController.java:220
+)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.withLocks(D
+efaultWorkerLeaseServi
+ce.java:249)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:109)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController.doRun(Def
+aultBuildController.ja
+va:181)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController.access$00
+0(DefaultBuildControll
+er.java:50)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController$BuildOpRu
+nnable.run(DefaultBuil
+dController.java:200)
+	at org.gradle.interna
+l.concurrent.ExecutorP
+olicy$CatchAndRecordFa
+ilures.onExecute(Execu
+torPolicy.java:64)
+	at org.gradle.interna
+l.concurrent.AbstractM
+anagedExecutor$1.run(A
+bstractManagedExecutor
+.java:47)
+Caused by: org.jetbrai
+ns.kotlin.gradle.tasks
+.CompilationErrorExcep
+tion: Compilation 
+error. See log for 
+more details
+	at org.jetbrains.kotl
+in.gradle.tasks.TasksU
+tilsKt.throwExceptionI
+fCompilationFailed(tas
+ksUtils.kt:20)
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leKotlinCompilerWork.r
+un(GradleKotlinCompile
+rWork.kt:141)
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leCompilerRunnerWithWo
+rkers$GradleKotlinComp
+ilerWorkAction.execute
+(GradleCompilerRunnerW
+ithWorkers.kt:73)
+	at org.gradle.workers
+.internal.DefaultWorke
+rServer.execute(Defaul
+tWorkerServer.java:63)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1$1.creat
+e(NoIsolationWorkerFac
+tory.java:66)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1$1.creat
+e(NoIsolationWorkerFac
+tory.java:62)
+	at org.gradle.interna
+l.classloader.ClassLoa
+derUtils.executeInClas
+sloader(ClassLoaderUti
+ls.java:100)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1.lambda$
+execute$0(NoIsolationW
+orkerFactory.java:62)
+	at org.gradle.workers
+.internal.AbstractWork
+er$1.call(AbstractWork
+er.java:44)
+	at org.gradle.workers
+.internal.AbstractWork
+er$1.call(AbstractWork
+er.java:41)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:204)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:199)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:66)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:157)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.cal
+l(DefaultBuildOperatio
+nRunner.java:53)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationExecutor.c
+all(DefaultBuildOperat
+ionExecutor.java:73)
+	at org.gradle.workers
+.internal.AbstractWork
+er.executeWrappedInBui
+ldOperation(AbstractWo
+rker.java:41)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1.execute
+(NoIsolationWorkerFact
+ory.java:59)
+	at org.gradle.workers
+.internal.DefaultWorke
+rExecutor.lambda$submi
+tWork$0(DefaultWorkerE
+xecutor.java:170)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.runExecuti
+on(DefaultConditionalE
+xecutionQueue.java:187
+)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.access$700
+(DefaultConditionalExe
+cutionQueue.java:120)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner$1.run(Defa
+ultConditionalExecutio
+nQueue.java:162)
+	at org.gradle.interna
+l.Factories$1.create(F
+actories.java:31)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.withLocks(D
+efaultWorkerLeaseServi
+ce.java:249)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:109)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:114)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.runBatch(D
+efaultConditionalExecu
+tionQueue.java:157)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.run(Defaul
+tConditionalExecutionQ
+ueue.java:126)
+	... 2 more
+
+
+BUILD FAILED in 4s

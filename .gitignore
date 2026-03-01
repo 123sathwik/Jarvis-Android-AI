@@ -1,0 +1,57 @@
+# ===============================
+# Android / Gradle
+# ===============================
+.gradle/
+build/
+*/build/
+local.properties
+.gradle-cache/
+
+# ===============================
+# IDE Files
+# ===============================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+log.txt
+build_log.txt
+full_logcat.txt
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# APK / Generated
+# ===============================
+*.apk
+*.ap_
+*.aab
+
+# ===============================
+# Keystore (IMPORTANT SECURITY)
+# ===============================
+*.jks
+*.keystore
+
+# ===============================
+# API Keys Protection
+# ===============================
+secrets.properties
+apikey.properties
+
+# ===============================
+# Temporary
+# ===============================
+captures/
+.externalNativeBuild/
+.cxx/
